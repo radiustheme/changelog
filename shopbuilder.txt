@@ -1,3 +1,11 @@
+	= 3.4.4 (Nov 16, 2026) =
+428	* Security: Hardened the bundled database query builder so request values can never run as PHP functions and expose database details.
+429	* Security: Abandoned Cart Recovery - a visitor can update or remove only their own tracked cart, completed orders close only the cart they came from, and the scheduled email delete and reschedule actions accept only valid IDs.
+430	* Security: Removed an outdated copy of the plugin that was accidentally bundled in the assets folder.
+431	* Fix: AI content generation no longer stops with a fatal error on PHP 7.4.
+432	* Fix: Social Share widget no longer causes a fatal error on PHP 8 when no layout is selected.
+433	* Fix: Widgets and controls now register correctly when Elementor initializes before ShopBuilder.
+434	* Fix: Updated Variation Gallery template version headers to resolve WooCommerce outdated template warnings.
 
 = 3.4.3 (Oct 29, 2026) =
 * Fix: Module settings repeaters now keep a value of 0 instead of clearing it on reload (e.g. Currency Switcher "Number of Decimals")
